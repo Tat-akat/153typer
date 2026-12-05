@@ -84,3 +84,7 @@ app.ico          图标
 ## 重新编译
 
 改完 `153Typer.ahk`，双击 `build.bat`（需要 AutoHotkey v1.1 的 Compiler 目录）。脚本必须保存为 **UTF-8 带 BOM**，否则中文会乱。
+
+## 许可证
+
+MIT License —— 可自由使用、修改、分发、商用，保留版权声明即可。见 [LICENSE](LICENSE)。
